@@ -2,7 +2,7 @@
 
 > The complete, beginner-friendly guide to pointing your custom domain at your site and redirecting every URL variant (http, https, www, non-www) to a single canonical URL, using Cloudflare DNS and Vercel.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![GitHub stars](https://img.shields.io/github/stars/jishnuteegala/canonical-url-redirect-guide?style=social)](https://github.com/jishnuteegala/canonical-url-redirect-guide)
 
@@ -346,7 +346,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 - [Vercel: Adding a custom domain](https://vercel.com/docs/domains/working-with-domains/add-a-domain)
 - [Cloudflare: Manage DNS records](https://developers.cloudflare.com/dns/manage-dns-records/how-to/create-dns-records/)
 - [Google: Consolidate duplicate URLs / canonicalisation](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)
-- [MDN: 308 Permanent Redirect](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/308)
+- [MDN: 308 Permanent Redirect](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/308)
 
 ## 📬 Support
 
